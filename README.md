@@ -1,37 +1,77 @@
-# Data Analysis Projects
+# Python Data Analysis Portfolio
 
-A collection of exploratory data analysis notebooks using Python to inspect datasets, clean and transform data, summarize patterns, and create visualizations.
+A curated collection of Python notebooks and foundational scripts for data inspection, cleaning, exploratory analysis, descriptive statistics and visualisation.
 
-## What this repository demonstrates
-- Loading and inspecting structured datasets with Pandas.
-- Data cleaning and preparation.
-- Exploratory analysis and descriptive statistics.
-- Visual communication using Matplotlib and Seaborn.
-- Applying analysis techniques to different subject areas.
+## Repository structure
 
-## Project areas
-The notebooks cover retail and supermarket sales, books, vehicles, music, web usage, population and temperature trends, student performance, public health, and other datasets. Each notebook is an individual analysis; methods and conclusions depend on its source dataset.
+```text
+foundations/
+  pandas/                    Pandas fundamentals and data-cleaning examples
+  exploratory-data-analysis/ General EDA learning notebooks
+  visualization/             Matplotlib and Seaborn exercises
 
-## Tools
-- Python, Jupyter Notebook
-- Pandas and NumPy
-- Matplotlib and Seaborn
+projects/
+  retail-and-commerce/       Retail, consumer, e-commerce and housing datasets
+  education/                 Student, learning and education datasets
+  public-health/              Public-health and health-related datasets
+  media-and-entertainment/   Music, film and streaming datasets
+  books-and-culture/         Book and reading-related analysis
+  public-datasets/            Population, environment, sport, web and company datasets
+
+learning-notes/               Course and learning notes
+```
+
+## Skills demonstrated
+
+- Loading and inspecting structured datasets.
+- Data cleaning, transformation and validation.
+- Handling missing values and inconsistent records.
+- Exploratory data analysis and descriptive statistics.
+- Grouping, correlation and pattern exploration.
+- Visualising data with Matplotlib and Seaborn.
+- Using Pandas and NumPy for analytical workflows.
+
+## Technology
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
 ## Run locally
+
 1. Clone the repository.
 2. Create and activate a virtual environment.
-3. Install dependencies: python -m pip install pandas numpy matplotlib seaborn jupyter
-4. Start Jupyter: jupyter notebook
-5. Open a notebook and follow its cells in order.
+3. Install the common libraries:
 
-## Repository notes
-This is a broad analysis collection rather than one production application. Some notebooks are exploratory or learning exercises, and similarly named or revised notebooks may overlap. Review each notebook's data source, assumptions, and outputs before relying on its findings.
+   ```bash
+   python -m pip install pandas numpy matplotlib seaborn jupyter
+   ```
 
-## Next improvements
-- Add a question, dataset source, and conclusion to each selected notebook.
-- Move datasets into clearly named folders when redistribution is permitted.
-- Remove redundant checkpoint and duplicate notebook versions after review.
-- Promote the strongest end-to-end analyses into standalone repositories.
+4. Start Jupyter:
+
+   ```bash
+   jupyter notebook
+   ```
+
+5. Open the notebook you want to review and run its cells in order.
+
+Some foundational scripts expect local CSV files such as data.csv or wrong.csv; those datasets are not included in the foundations folder. Check each notebook for its own data requirements and source.
+
+## Project quality and interpretation
+
+This repository contains both applied analyses and learning exercises. It is not a single production application. Dataset totals and model outputs are specific to the notebook and should not be interpreted as independently verified business or scientific conclusions. Review the data source, assumptions, cleaning decisions and analysis before relying on any result.
+
+## Selected project areas
+
+- Retail and sales analysis.
+- Student performance and education data.
+- Public-health datasets.
+- Music, film and streaming catalogues.
+- Population, environment, sports and web data.
 
 ## Topics
-python, pandas, numpy, jupyter-notebook, exploratory-data-analysis, data-visualization, matplotlib, seaborn
+
+python, pandas, numpy, jupyter-notebook, exploratory-data-analysis, data-cleaning, data-visualization, matplotlib, seaborn
